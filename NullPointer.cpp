@@ -7,3 +7,4 @@ int main(){
     cout<<ptr<<endl;
     return 0;
 }
+// Doesn't allow Dereference.
